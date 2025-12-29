@@ -1,0 +1,14 @@
+{
+  "mappings": {
+    "properties": {
+      "sensor_id": { "type": "keyword" },
+      "ts": { "type": "date" },
+      "temperature": { "type": "float" },
+      "pressure": { "type": "float" },
+      "vibration": { "type": "float" },
+      "score": { "type": "float" },
+      "is_anomaly": { "type": "boolean" },
+      "raw": { "type": "object", "enabled": true }
+    }
+  }
+}
